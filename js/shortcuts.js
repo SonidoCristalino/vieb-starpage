@@ -52,7 +52,7 @@ export default [
         Music: "https://music.youtube.com/",
         "P!": "http://www.poringa.net/mi/",
         Wheater: "https://www.smn.gob.ar/",
-        // Pinterest: "https://ar.pinterest.com/",
+        Libros: "https://open-slum.org/",
         Twitter: "https://x.com/home",
         Odysee: "https://odysee.com/",
         Chess: "https://www.chess.com/home",
