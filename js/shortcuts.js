@@ -59,7 +59,7 @@ export default [
         "Biblioteca Secreta": "http://bibliotecasecreta.nl",
         "Piped Video": "https://piped.wireway.ch/trending",
         "Reconquista TV": "https://reconquistatv.blogspot.com/",
-        "4Chan": "https://www.4chan.org/",
+        "4Chan": "https://boards.4chan.org/gif/catalog",
         // Trakt: "https://trakt.tv/users/peterrauscher/lists",
         // Fmovies: "https://fmovies.to/home",
         // Zoro: "https://zoro.to",
